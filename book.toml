@@ -1,0 +1,28 @@
+[book]
+title = "ROS 2 for MRS UAV Development"
+description = "A guided path from your first node to autonomous precision landing."
+authors = ["MRS Group"]
+language = "en"
+src = "src"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "ayu"
+smart-punctuation = true
+git-repository-url = "https://github.com/prayagk101/training"
+site-url = "/training/"
+
+[output.html.fold]
+enable = true
+level = 1
+
+[output.html.print]
+enable = true
+page-break = true
+
+[output.html.search]
+enable = true
+limit-results = 30
+use-boolean-and = true
+boost-title = 2
+boost-hierarchy = 2
